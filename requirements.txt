@@ -1,0 +1,6 @@
+# MandiMitra uses only Python 3.10+ standard library modules:
+# - sqlite3 (embedded relational database)
+# - tkinter / ttk (desktop graphical user interface)
+# - datetime (ISO 8601 date validation)
+#
+# No external third-party pip packages are required.
